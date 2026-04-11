@@ -1,0 +1,9 @@
+{
+  "name": "YourSOS",
+  "description": "Emergency assistance via voice or tap. Includes Kid Mode for safe location sharing without false emergency calls.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
